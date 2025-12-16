@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List Your Car - Re:Zero Autos</title>
+    <link rel="stylesheet" href="car_style.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1 class="logo">Re:Zero Autos</h1>
+        <nav>
+            <ul>
+                <li><a href="car_index.html">Showroom</a></li>
+                <li><a href="car_upload.html">List Car</a></li>
+                <li><a href="car_checkout.html">Checkout (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="upload-section">
+            <h2>List New Car</h2>
+            <form id="upload-form">
+                <input type="text" id="product-name" placeholder="Car Make and Model (e.g., Toyota Camry)" required>
+                <input type="number" id="product-price" placeholder="Price (₦)" required>
+                <input type="file" id="product-image" accept="image/*" required>
+                <button type="submit">List Car for Sale</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="car_script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Re:ZeroRe Autos</title>
+    <link rel="stylesheet" href="car_style.css">
+</head>
+<body>
+    <header class="main-header">
+        <h1 class="logo">Re:Zero Autos</h1>
+        <nav>
+            <ul>
+                <li><a href="car_index.html">Showroom</a></li>
+                <li><a href="car_upload.html">List Car</a></li>
+                <li><a href="car_checkout.html">Checkout (<span id="cart-count">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="checkout-section">
+            <h2>Complete Purchase</h2>
+            <div id="cart-items">
+                </div>
+            <div class="cart-total">
+                <span id="total-price">Total: ₦0</span>
+            </div>
+            <form id="order-form">
+                <h3>Contact and Collection Details</h3>
+                <input type="text" id="full-name" placeholder="Full Name" required>
+                <input type="text" id="delivery-address" placeholder="Preferred Contact Phone/Email" required>
+                <button type="submit" id="place-order-btn">Submit Purchase Request</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="car_script.js"></script>
+</body>
+</html>
